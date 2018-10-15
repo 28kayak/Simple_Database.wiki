@@ -8,3 +8,4 @@ db >> .table
 Unrecognized command '.table' .
 db >> .exit
 ```
+ここまでで、パート１が終了しました。
