@@ -1,6 +1,6 @@
 # How to Run -- 実行方法--
 
-***
+## Build 方法
 ```sh
 # go to build directory 
 cd build 
@@ -11,4 +11,8 @@ Build する。
 ```sh
 # build 
 cmake ../ 
+```
+## 実行方法
+```sh
+./simple_database 
 ```
